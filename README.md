@@ -30,9 +30,9 @@ Book-Crossing: http://www2.informatik.uni-freiburg.de/
 
 # 5.Requirement
 
-This code runs in a Python 3.9.16 environment.
+This code runs in a Python 3.13.x environment.
 
-* Torch == 1.13.1 + cu116
+* Torch == 2.7.x+Cuda 12.8
 * Numpy == 1.23.5
 * Pandas == 1.5.3
 
