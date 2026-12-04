@@ -33,8 +33,8 @@ Book-Crossing: http://www2.informatik.uni-freiburg.de/
 This code runs in a Python 3.13.x environment.
 
 * Torch == 2.7.x+Cuda 12.8
-* Numpy == 1.23.5
-* Pandas == 1.5.3
+* Numpy == 2.3.x
+* Pandas == 2.3.x or 3.0.x
 
 # 6.Citation
 
